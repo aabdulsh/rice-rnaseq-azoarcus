@@ -1,0 +1,39 @@
+# Raw sequencing reads
+raw_data/
+trimmed_data/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+
+# Reference genome and STAR index
+reference/
+star_index/
+*.fasta
+*.fasta.gz
+*.fa
+*.fa.gz
+*.gtf
+*.gtf.gz
+
+# Large alignment files
+alignment/
+*.bam
+*.sam
+*.bai
+
+# Temporary files and job logs
+temp_fastq/
+logs/
+*.out
+*.tmp
+
+# Software and cache files
+software/
+__pycache__/
+.Rhistory
+.RData
+
+# macOS files
+.DS_Store
