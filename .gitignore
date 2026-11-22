@@ -37,3 +37,10 @@ __pycache__/
 
 # macOS files
 .DS_Store
+
+# Local software installations and package caches
+/conda_pkgs/
+/r_deseq2_env/
+
+# Temporary sequencing files
+/temp_fastq/
