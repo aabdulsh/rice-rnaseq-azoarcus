@@ -1,0 +1,24 @@
+Rice root RNA-seq: Azoarcus inoculation
+Comparison: Inoculated vs Control
+Biological replicates: 3 vs 3
+Genes in annotation: 36061
+Genes after filtering: 26846
+Significant genes (adjusted p < 0.05): 142
+Upregulated in inoculated: 53
+Downregulated in inoculated: 89
+
+Positive log2FoldChange = higher expression in inoculated
+Negative log2FoldChange = higher expression in control
+
+DESeq2 results:
+
+out of 26846 with nonzero total read count
+adjusted p-value < 0.05
+LFC > 0 (up)       : 53, 0.2%
+LFC < 0 (down)     : 89, 0.33%
+outliers [1]       : 12, 0.045%
+low counts [2]     : 1041, 3.9%
+(mean count < 3)
+[1] see 'cooksCutoff' argument of ?results
+[2] see 'independentFiltering' argument of ?results
+
