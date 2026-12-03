@@ -91,8 +91,7 @@ sample quality, and annotation validation.
 - [x] Combine four runs per biological sample
 - [x] Complete DESeq2 differential expression analysis
 - [x] Generate PCA, volcano, MA, and heatmap figures
-- [ ] Verify library strandedness and interpret gene functions
-- [ ] Finalize biological interpretation and presentation
+
 
 ## Reproducibility
 
